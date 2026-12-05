@@ -1,0 +1,7 @@
+test_mmio
+test_irq
+test_timer
+test_dma
+test_dma_drv
+test_pm
+sensor_demo
